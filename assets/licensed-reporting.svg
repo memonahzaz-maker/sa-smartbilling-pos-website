@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320">
+<defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#164d89"/><stop offset="1" stop-color="#07182f"/></linearGradient></defs>
+<ellipse cx="260" cy="293" rx="180" ry="12" fill="#020712" opacity=".5"/>
+<rect x="52" y="20" width="416" height="218" rx="15" fill="#101d31" stroke="#85b9ed" stroke-width="5"/><rect x="66" y="34" width="388" height="190" rx="8" fill="#081a31"/>
+<rect x="78" y="46" width="364" height="26" rx="5" fill="#123c6c"/><circle cx="92" cy="59" r="4" fill="#55d0ff"/><path d="M108 59h95" stroke="#d9eeff" stroke-width="5" stroke-linecap="round"/>
+<rect x="78" y="82" width="58" height="129" rx="5" fill="#0e2c50"/><g stroke="#8dc8fa" stroke-width="3" stroke-linecap="round"><path d="M90 98h32M90 117h26M90 136h32M90 155h27M90 174h31"/></g>
+<g><rect x="147" y="82" width="88" height="42" rx="6" fill="#155d9e"/><rect x="243" y="82" width="88" height="42" rx="6" fill="#116c70"/><rect x="339" y="82" width="103" height="42" rx="6" fill="#194c85"/></g>
+<g fill="#eaf5ff" opacity=".9"><rect x="157" y="91" width="53" height="4" rx="2"/><rect x="157" y="103" width="38" height="9" rx="3"/><rect x="253" y="91" width="53" height="4" rx="2"/><rect x="253" y="103" width="38" height="9" rx="3"/><rect x="349" y="91" width="62" height="4" rx="2"/><rect x="349" y="103" width="40" height="9" rx="3"/></g>
+<!-- chart panel -->
+<rect x="147" y="133" width="185" height="78" rx="6" fill="#f1f6fc"/><path d="M162 196h154M162 178h154M162 160h154" stroke="#d4e1ef" stroke-width="2"/>
+<g fill="#267bd0"><rect x="174" y="180" width="17" height="16" rx="2"/><rect x="200" y="169" width="17" height="27" rx="2"/><rect x="226" y="157" width="17" height="39" rx="2"/><rect x="252" y="165" width="17" height="31" rx="2"/><rect x="278" y="147" width="17" height="49" rx="2"/></g>
+<!-- top sellers list -->
+<rect x="340" y="133" width="102" height="78" rx="6" fill="#f1f6fc"/><path d="M352 148h76M352 164h65M352 180h76M352 196h53" stroke="#8da7c1" stroke-width="4" stroke-linecap="round"/><circle cx="356" cy="148" r="3" fill="#2f84da"/><circle cx="356" cy="164" r="3" fill="#2f84da"/><circle cx="356" cy="180" r="3" fill="#2f84da"/>
+<path d="M221 239h78l18 42H203z" fill="#4d6e91"/><rect x="173" y="281" width="174" height="9" rx="5" fill="#94b1d0"/>
+</svg>
